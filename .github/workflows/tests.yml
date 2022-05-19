@@ -2,8 +2,8 @@ name: tests
 
 on:
   push:
-    branches:
-      - master
+    #branches:
+      #- master
   pull_request: null
 
 jobs:
@@ -12,7 +12,8 @@ jobs:
     strategy:
       matrix:
         pyver: [3.7, 3.8, 3.8]
-        os: [macos-latest, ubuntu-latest]
+        #os: [macos-latest, ubuntu-latest]
+        os: [windows-latest]
     runs-on: ${{ matrix.os }}
 
     steps:
